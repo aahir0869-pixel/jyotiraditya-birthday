@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 1st Birthday Jyotiraditya ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#000;
+color:white;
+overflow-x:hidden;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(180deg,#000,#0f172a);
+}
+
+.hero h1{
+font-size:3rem;
+animation:glow 2s infinite alternate;
+}
+
+.hero p{
+margin-top:15px;
+font-size:1.2rem;
+opacity:.9;
+}
+
+@keyframes glow{
+from{ text-shadow:0 0 10px #fff; }
+to{ text-shadow:0 0 30px #38bdf8; }
+}
+
+.photo-section{
+padding:40px 20px;
+text-align:center;
+}
+
+.photo{
+width:90%;
+max-width:420px;
+border-radius:25px;
+box-shadow:0 0 40px rgba(255,255,255,.25);
+animation:zoom 12s infinite alternate ease-in-out;
+}
+
+@keyframes zoom{
+from{transform:scale(1);}
+to{transform:scale(1.08);}
+}
+
+.message{
+padding:30px;
+max-width:700px;
+margin:auto;
+font-size:1.15rem;
+line-height:1.9;
+text-align:center;
+}
+
+.message p{
+margin-bottom:20px;
+opacity:0;
+transform:translateY(30px);
+animation:fadeUp 1s forwards;
+}
+
+.message p:nth-child(2){animation-delay:1s;}
+.message p:nth-child(3){animation-delay:2s;}
+.message p:nth-child(4){animation-delay:3s;}
+
+@keyframes fadeUp{
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.footer{
+padding:50px 20px;
+text-align:center;
+font-size:1.2rem;
+}
+
+.hearts{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+overflow:hidden;
+}
+
+.heart{
+position:absolute;
+bottom:-50px;
+animation:float linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+opacity:0;
+}
+20%{opacity:1;}
+100%{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<section class="hero">
+<h1>🎂 Happy 1st Birthday 🎂</h1>
+<p>Our Little Prince ❤️ Jyotiraditya ❤️</p>
+</section>
+
+<section class="photo-section">
+<img src="jyotiraditya.jpg" class="photo" alt="Jyotiraditya">
+</section>
+
+<section class="message">
+<p>
+One year ago, you entered our lives and filled our home with endless love, laughter, and happiness.
+</p>
+
+<p>
+Your tiny hands, innocent smile, and beautiful eyes have become the brightest part of our days.
+</p>
+
+<p>
+You may be too little to understand these words today, but one day you'll know how deeply you are loved.
+</p>
+
+<p>
+The day you were born, I didn't just get a younger brother...
+I got a lifelong friend and a little piece of my heart.
+❤️
+</p>
+</section>
+
+<section class="footer">
+✨ Happy 1st Birthday, Jyotiraditya ✨<br><br>
+Forever Loved ❤️<br>
+— Your Big Brother
+</section>
+
+<script>
+const hearts=document.getElementById("hearts");
+
+for(let i=0;i<40;i++){
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(15+Math.random()*20)+"px";
+h.style.animationDuration=(6+Math.random()*8)+"s";
+h.style.animationDelay=Math.random()*5+"s";
+hearts.appendChild(h);
+}
+</script>
+
+</body>
+</html>
